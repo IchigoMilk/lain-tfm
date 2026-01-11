@@ -9,6 +9,7 @@ IchigoMilk( X: [@MilkyPoyopoyo](https://twitter.com/MilkyPoyopoyo) )が、岩倉
 ## ディレクトリ構成
 
 - `layer/`: 原稿のイラストレイヤデータ( [Krita](https://krita.org/) で作成しました。.psdはKritaでPhotoshop形式に変換したもの、.pngは書き出し結果です。)
+    * 描いてはマージ描いてはマージで、レイヤデータとしては面白さがない気がしましたので、おまけのイラストのデータも含めました( lay.kra/.png )。
 - `scripts/`:
     * story.md: アイデア出しのメモとシナリオプロット
     * *.txt: 各ページの文章テキスト(Krita上で少々編集したので.kraの中身と完全一致していないかもしれません)
