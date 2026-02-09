@@ -18,6 +18,7 @@ IchigoMilk( X: [@MilkyPoyopoyo](https://twitter.com/MilkyPoyopoyo) )が、岩倉
 
 ## ライセンス
 
-この作品は [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/) の下に提供します。  
+オフィシャルの二次創作ガイドラインである [lainTTL](https://www.nbcuni.co.jp/rondorobe/anime/lain/ttl) に従います。  
+`templates` 以下は [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/) の下に提供します。  
 
 なお、合同誌自体は 「RDK文化観測班 / T.F.Magazine編集部」様( X: [@rdkpublishing](https://twitter.com/rdkpublishing) )の著作物です。
